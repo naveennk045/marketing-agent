@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "id": "smartwatch_001",
+      "name": "SmartWatch Pro X",
+      "price": "$199.99",
+      "description": "Advanced fitness tracking smartwatch with heart rate monitor, sleep tracking, and 7-day battery life.",
+      "features": [
+        "AMOLED Display",
+        "Heart Rate Monitor",
+        "Sleep Tracking",
+        "7-Day Battery",
+        "Water Resistant (5ATM)",
+        "GPS Enabled",
+        "Android & iOS Compatible"
+      ],
+      "image_url": "https://via.assets.so/watch.png?id=1&q=95&w=400&h=400&fit=fill",
+      "product_link": "https://example.com/smartwatch-pro-x",
+      "category": "wearables"
+    },
+    {
+      "id": "earbuds_001",
+      "name": "SoundBuds Ultra",
+      "price": "$149.99",
+      "description": "Wireless earbuds with active noise cancellation, superior sound quality, and 24-hour total playtime.",
+      "features": [
+        "Active Noise Cancellation",
+        "24-Hour Battery",
+        "Wireless Charging Case",
+        "Touch Controls",
+        "IPX4 Water Resistant",
+        "Crystal Clear Audio",
+        "Low Latency Gaming Mode"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+      "product_link": "https://example.com/soundbuds-ultra",
+      "category": "audio"
+    },
+    {
+      "id": "camera_001",
+      "name": "SecurityCam AI Pro",
+      "price": "$299.99",
+      "description": "AI-powered security camera with night vision, motion detection, and cloud storage integration.",
+      "features": [
+        "4K Resolution",
+        "AI Motion Detection",
+        "Infrared Night Vision",
+        "Two-Way Audio",
+        "Cloud & Local Storage",
+        "Mobile App Control",
+        "Works Offline"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1557821552-17105176677c?w=400&h=400&fit=crop",
+      "product_link": "https://example.com/securitycam-ai-pro",
+      "category": "security"
+    },
+    {
+      "id": "tablet_001",
+      "name": "TabPro 12",
+      "price": "$499.99",
+      "description": "12-inch tablet with powerful processor, stylus support, and premium display for work and entertainment.",
+      "features": [
+        "12-inch OLED Display",
+        "128GB Storage",
+        "Stylus Included",
+        "10-Hour Battery",
+        "5G Connectivity",
+        "Premium Build Quality",
+        "Keyboard Compatible"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3af4abd8?w=400&h=400&fit=crop",
+      "product_link": "https://example.com/tabpro-12",
+      "category": "tablets"
+    }
+  ],
+  "company_info": {
+    "name": "TechGadget Store",
+    "mission": "Bringing the latest technology to your hands",
+    "support_hours": "9 AM - 6 PM IST (Mon-Fri)"
+  }
+}
